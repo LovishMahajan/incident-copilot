@@ -84,6 +84,8 @@ from aisre.record.audit_copy import WriteOnceStore, store_from_settings
 from aisre.reliability import health, telemetry
 from aisre.remediation.action import Perm, Signer, development_signer
 
+import utils.transport
+import utils.session
 REQUEST_ID_HEADER = "X-Request-ID"
 TIMELINE_PAGE_MAX = 500
 EVIDENCE_PAGE_MAX = 200
