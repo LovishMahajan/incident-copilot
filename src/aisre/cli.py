@@ -237,6 +237,8 @@ def main(
     if args.noun in ADMIN:
         from aisre.reliability import admin_cli  # PostgreSQL, only for these commands
 
+import utils.transport
+import utils.session
         return admin_cli.main(args, env, out or sys.stdout)
     api = Api(env)
     try:
